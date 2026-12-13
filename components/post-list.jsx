@@ -19,7 +19,7 @@ export default function PostList({ posts, paginator }) {
             <article key={post.slug} className="post-card">
               <div className="packet">
                 <div className="packet__top"><span>Farm note</span><span className="reg" aria-hidden="true"></span></div>
-                <div className="packet__art"><img src={post.cover} alt="" width="200" height="200" loading="lazy" /></div>
+                <div className="packet__art"><img src={post.cover} alt={post.alt} width="200" height="200" loading="lazy" /></div>
                 <h2 className="packet__name"><a href={post.url}>{post.title}</a></h2>
                 <p className="post-card__excerpt">{post.description}</p>
                 <p className="post-card__by"><span>Bramblecut Farm</span><span className="post-date">{post.date}</span></p>

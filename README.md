@@ -42,7 +42,7 @@ Write the finished static site to `out/`:
 npm run build
 ```
 
-The site title, description and every service setting live in `site.config.js`. Pages are `app/<route>/page.jsx`; the shared shell is `app/layout.jsx`, with the header and footer in `components/`; styles, scripts and images sit in `public/assets/`. Links are plain `<a>` tags, so every page load runs `public/assets/js/main.js`. Blog posts are `posts/*.html`, each opening with a front matter block; `app/blog/page.jsx` and `app/blog/page/[number]/page.jsx` list them 6 at a time through `components/post-list.jsx`, and `app/blog/[slug]/page.jsx` shows one.
+Every service setting lives in `site.config.js`, with the site title and description, which only a page that sets none of its own shows. Pages are `app/<route>/page.jsx`, each setting its title and description in its `metadata` export; the shared shell is `app/layout.jsx`, with the header and footer in `components/`; styles, scripts and images sit in `public/assets/`. Links are plain `<a>` tags, so every page load runs `public/assets/js/main.js`. Blog posts are `posts/*.html`, each opening with a front matter block; `app/blog/page.jsx` and `app/blog/page/[number]/page.jsx` list them 6 at a time through `components/post-list.jsx`, and `app/blog/[slug]/page.jsx` shows one.
 
 To deploy, connect the repo to Netlify: the included `netlify.toml` runs that same build and publishes `out`. Any static host works the same way.
 
@@ -62,6 +62,8 @@ To deploy, connect the repo to Netlify: the included `netlify.toml` runs that sa
 - `/about/` About the farm
 - `/contact/` Write to the farm
 - `/blog/` Farm notes
+
+The pages show the email address support@dreamr.design: replace it with your own.
 
 ## Settings
 
